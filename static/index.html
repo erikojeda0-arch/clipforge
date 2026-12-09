@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipForge</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 12a14 14 0 0 0 28 0z' fill='%2343A866'/><path d='M5 12a11 11 0 0 0 22 0z' fill='%23FF5C7A'/><circle cx='12' cy='16' r='1.3' fill='%23201A26'/><circle cx='17' cy='18' r='1.3' fill='%23201A26'/><circle cx='21' cy='15' r='1.3' fill='%23201A26'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#new">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12a14 14 0 0 0 28 0z" fill="var(--rind)"/><path d="M5 12a11 11 0 0 0 22 0z" fill="var(--melon)"/><circle cx="12" cy="16" r="1.3" fill="var(--seed)"/><circle cx="17" cy="18" r="1.3" fill="var(--seed)"/><circle cx="21" cy="15" r="1.3" fill="var(--seed)"/></svg>
+      <span>ClipForge</span>
+    </a>
+    <a class="btn primary block" href="#new">New video</a>
+    <nav id="projectList" class="plist" aria-label="Projects"></nav>
+    <div class="side-foot">
+      <div id="queueInfo" class="queue"></div>
+      <a href="#schedule" class="side-link" id="schedLink">Scheduled posts</a>
+      <a href="#settings" class="side-link" id="settingsLink">Settings</a>
+    </div>
+  </aside>
+  <main id="main" class="main"></main>
+</div>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-scrim" data-close></div>
+  <section class="drawer-panel" role="dialog" aria-modal="true" aria-label="Edit clip"></section>
+</div>
+<div id="modal" class="modal" hidden>
+  <div class="modal-scrim" data-close></div>
+  <section class="modal-panel" role="dialog" aria-modal="true"></section>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="/static/editor.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

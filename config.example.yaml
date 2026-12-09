@@ -1,0 +1,28 @@
+# ClipForge settings. Most of these can be changed in the app under Settings.
+# Anything you leave out uses the default.
+
+# Folders shown under "Your recordings". Point this at your OBS recordings folder.
+# Empty = your Videos folder on Windows, Movies on Mac.
+library_folders: []
+#  - "C:\\Users\\you\\Videos\\OBS"
+
+ai:
+  backend: claude_code        # claude_code = uses your Claude plan | api = Anthropic API key
+  claude_code_model: opus     # opus (best picks, default) | sonnet (faster) | haiku
+  # anthropic_api_key: "sk-ant-..."
+
+transcribe:
+  model: large-v3-turbo       # large-v3 for max accuracy
+  language: null              # null = auto detect each video, or en / es
+
+clips:
+  min_seconds: 15
+  max_seconds: 90
+  auto_render_top: 0          # set to e.g. 5 to auto-render the 5 best clips of every VOD
+
+render:
+  fps: 30
+  quality: 21
+  caption_style: mozi         # any key from the caption library, or none
+  default_layout: auto        # auto | facecam | track | podcast | podcast_stack | gameplay | gameplay_crop
+  audio_track: 0              # OBS multi-track recordings: 0 = track 1

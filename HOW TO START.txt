@@ -1,0 +1,31 @@
+ClipForge - how to start
+========================
+
+WINDOWS
+1. Unzip this folder somewhere you'll keep it, like C:\ClipForge.
+   Don't run it from inside the zip.
+2. Double-click "Start ClipForge (Windows)".
+   The first time it installs what it needs. That takes 5 to 10 minutes.
+   If Windows says "Windows protected your PC", click More info, then Run anyway.
+3. ClipForge opens in your browser. Keep the black window open while you use it.
+   Next time, use the ClipForge icon on your desktop.
+
+MAC
+1. Unzip the folder.
+2. Right-click "Start ClipForge (Mac)" and choose Open. You only need to right-click the first time.
+   It needs Homebrew. Get it from https://brew.sh if you don't have it.
+3. ClipForge opens in your browser. Keep the Terminal window open while you use it.
+
+FINDING CLIPS WITH AI
+ClipForge uses Claude to pick the best moments. Set up one of these:
+- Claude Code installed and signed in on this computer. Uses your Claude plan.
+- An Anthropic API key pasted in Settings.
+Without either, you can still caption and reframe videos. Just turn off "Find clips with AI".
+
+SAME LOOK ACROSS COMPUTERS
+If someone sent you a clipforge-setup.json file:
+Settings > Share your setup > Import a setup file.
+That brings over their presets, logo, caption style and facecam position.
+
+QUITTING
+Close the black window (Windows) or Terminal window (Mac).
